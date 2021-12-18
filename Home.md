@@ -1,5 +1,3 @@
-Welcome to the telbby-validation wiki!
-
 ### 배포 방법
 
 ```bash
